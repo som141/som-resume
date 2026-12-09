@@ -1,12 +1,14 @@
 # 윤영주
 
+[이력서 PDF](resume/Yoon_Youngju_Resume.pdf) · [포트폴리오 PDF](portfolio/Yoon_Youngju_Backend_Portfolio.pdf)
+
 단국대학교 소프트웨어학과에 재학 중이며 Java와 Spring으로 백엔드를 개발하고 있습니다. 직접 만든 Discord 봇을 지인들과 사용하면서 운영 중 생긴 문제를 고쳐 왔습니다.
 
 ![프로필](image.png)
 
 - 연락처:010-8977-9897
 - GitHub: [som141](https://github.com/som141)
-- 포트폴리오: [Markdown](portfolio/PORTFOLIO.md) · [PDF](portfolio/Yoon_Youngju_Backend_Portfolio.pdf)
+- [포트폴리오 상세 기록](portfolio/PORTFOLIO.md)
 - 학력: 단국대학교 소프트웨어 전공 · 2023.03 입학
 
 ## 기술
